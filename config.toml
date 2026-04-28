@@ -1,0 +1,23 @@
+debug = true
+server_port = 5000
+auth_token = '123456'
+
+[[commands]]
+name = 'deploy-app'
+description = 'deploy app to server'
+path = '/home/user/app/deploy-production.sh'
+logs_path = '/home/user/app/logs'
+args = ['github_user', 'github_token']
+auth_token = '89aiosdioadasddmjasj'
+
+[[commands]]
+auth_token = '55555'
+name = 'ls-files'
+script = """
+echo "hello"
+sleep 2
+ls
+echo "bye"
+"""
+log_path = '/home/tmp/logs/ls-files'
+args = []
